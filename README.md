@@ -1,85 +1,65 @@
-//---------------------------------------------////---------------------------------------------//
+//---------------------------------------------//
+//---------------------------------------------//
 
+COMO QUE FUNCIONA O SISTEMA VIGUCORP - GESTÃO INDUSTRIAL
 
-COMO QUE FUNCIONA O SISTEMA DE PRONTUÁRIO MÉDICO--->
-
+O ViGuCorp é uma plataforma centralizada para gerenciar todas as etapas da sua operação industrial, desde o pedido do cliente até a produção e o controle financeiro.
 
 FUNCIONALIDADES:
-1- Gerenciar Pacientes:
-Ele adiciona, edita e deleta os pacientes, alem de registrar os dados completos em "nome", "CPF", "Telefone", "Endereço", "Data de Nascimento", "Sexo", "Email", "Senha" e "Data de Cadastro". Além de armazenar o diagnostico e a data de nascimento do paciente.
 
-2- Avaliação Clínicas:
-Ele registra as avaliações detalhadas dos pacientes. Documenta diagnósticos, encaminhamentos e acompanhamentos. Tendo um histórico completo de avaliações do paciente.
+1 - Gestão de Pedidos e Clientes(Visualizado na Image 1: Inserção de Pedido do Cliente)
 
-3- Evolução Diária:
-Registra as notas de consulta pela data, permitindo acompanhar a evolução do paciente ao longo do tempo. Documentando em tempo real o atendimento com o "Histórico" completo 
-em ordem cronológica.
+Gerenciar Clientes e Pedidos: Adicione, edite e acompanhe os pedidos dos clientes. O sistema registra dados completos como "Cliente", "Nº Pedido", "Data do Pedido", "Condição de Pagamento" e os itens solicitados.
 
-4- Controle Financeiro:
-Registrar os pagamentos dos pacientes, permitindo acompanhar o fluxo de caixa do consultório e ver quanto falta receber.
+Histórico de Pedidos: Armazena o histórico completo de pedidos anteriores de cada cliente para consulta rápida.
 
-5- Impressão e Exportação:
-Imprimir prontuários em PDF, exportar dados em JSON com um layout responsivo para impressão.
+2 - Fichas PVR (Processo de Venda e Representação)(Visualizado na Image 2: Detalhes da Ficha PVR)
 
+Acompanhamento Detalhado: Registra e documenta cada Ficha PVR, vinculando-a a um cliente, pedido, produto e quantidade.
 
-//---------------------------------------------////---------------------------------------------//
+Status de Produção: Permite monitorar o status da PVR (ex: "EM ANÁLISE") e o fluxo de produção, incluindo ordens de produção (OPs) e certificados de qualidade (CQs).
 
+Histórico da PVR: Mantém um registro cronológico de todas as atualizações de status e observações da ficha.
 
-COMO COMEÇAR--->
+3 - Controle de Estoque (SGV)(Visualizado na Image 3: SGV - Controle de Estoque)
+
+Rastreabilidade de Itens: Gerencia o estoque de matérias-primas e peças (itens). Registra dados como "Item código", "Descrição", "Tipo de item", saldos (real, alocado, em trânsito) e peso.
+
+Movimentações de Estoque: Permite a inclusão manual ou automática de movimentos de estoque (entradas/saídas), vinculando-os a PVRs, ordens ou notas fiscais (NFs).
+
+Histórico Completo: Documenta todas as movimentações de estoque em ordem cronológica para auditoria e controle.
+
+4 - Controle Financeiro Industrial(Visualizado na Image 4: Painel Financeiro)
+
+Fluxo de Caixa: Registra o faturamento por pedido de cliente, compras de matéria-prima e saldo operacional.
+
+Visibilidade do Faturamento: Permite acompanhar a carteira de pedidos (vendas) e ver os valores totais a receber e os status de pagamento.
+
+5 - Equipe, Acessos e Notificações(Visualizado na Image 5 e Image 6)
+
+Gestão de Usuários: Gerencia a equipe, definindo cargos (ex: "Administrador") e níveis de acesso. Suporta segurança em duas etapas (2FA).
+
+Central de Notificações: Sistema integrado para alertas de produção, estoque, comunicados internos e aprovações de acesso, garantindo que a equipe esteja sempre informada.
+
+Relatórios: Funcionalidade para impressão de relatórios financeiros e outros dados gerenciais.
+
+//---------------------------------------------//
+//---------------------------------------------//
+
+COMO COMEÇAR COM O VIGUCORP (DESENVOLVIMENTO)
+
+Se você é um desenvolvedor e deseja rodar o projeto localmente ou fazer o deploy, siga os passos abaixo.
 
 PRÉ-REQUISITOS:
-* Node.js (v16 ou superior instalado);
-* NPM (geralmente vem com o Node.js);
+
+Node.js (v16 ou superior instalado);
+
+NPM (geralmente vem com o Node.js);
 
 INSTALAÇÃO LOCAL:
-1. Clone ou baixe os arquivos do projeto;
-2. Instale as dependências;
 
-CODIGO NO BASH:
-```bash
-npm install
-```
+Clone ou baixe os arquivos do projeto.
 
-3. Inicie o servidor:
-```bash
-npm run dev
-```
+Abra o terminal na pasta do projeto.
 
-4. Acesse o navegador:
-http://localhost:3000
-
-BUILD PARA A PRODUÇÃO:
-```bash
-npm run build
-```
-Os arquivos compilados estarão em "/dist"
-
-DEPLOY NO VERCEL:
-Opção 1: Via Terminal que é o recomendado
-
-1. Instale o Vercel CLI:
-```bash
-npm install -g vercel
-```
-
-2. Faça login no Vercel:
-```bash
-vercel login
-```
-
-3. Faça o deploy:
-```bash
-vercel
-```
-Seguindo as instruções no terminal, o vercel vai detectar automaticamente que é um projeto Vite + React.
-
-
-Opção 2: Via GitHub(Mais Fácil)
-1. Suba o projeto no GitHub
-```bash
-git init
-git add .
-git commit -m "Initial commit"
-git remote add origin https://github.com/seu-usuario/medical-record-system.git
-git push -u origin main
-```
+Instale as dependências:
