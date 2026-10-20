@@ -1,0 +1,39 @@
+{
+    "name": "vigucorp-sgv",
+    "version": "2.0.0",
+    "description": "SGV - Sistema de Gestão ViGuCorp (Vendas, Fichas PVR, Almoxarifado e Produção Industrial)",
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "deploy": "vercel"
+    },
+    "dependencies": {
+        "@upstash/redis": "^1.38.4",
+        "ioredis": "^6.0.0",
+        "lucide-react": "^0.263.1",
+        "qrcode": "^1.5.4",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0"
+    },
+    "devDependencies": {
+        "@vitejs/plugin-react": "^4.0.0",
+        "autoprefixer": "^10.5.6",
+        "postcss": "^8.5.28",
+        "tailwindcss": "^3.4.19",
+        "vite": "^4.4.0"
+    },
+    "keywords": [
+        "vigucorp",
+        "sgv",
+        "erp",
+        "fabrica",
+        "usinagem",
+        "pvr",
+        "almoxarifado"
+    ],
+    "author": "ViGuCorp",
+    "license": "ISC"
+}
